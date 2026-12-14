@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Example · CV</title>
+  <meta name="description" content="MSc Remote Sensing and Environmental Mapping, University College London">
+  <style>
+:root { --text: #1f2328; --muted: #57606a; --accent: #0b6e4f; --rule: #d0d7de; --bg: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #e6edf3; --muted: #9da7b3; --accent: #4ec9a0; --rule: #30363d; --bg: #0d1117; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 1.25rem; background: var(--bg); color: var(--text);
+       font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+header, main, footer { max-width: 44rem; margin: 0 auto; }
+header { padding-top: 3rem; padding-bottom: 1.5rem; border-bottom: 3px solid var(--accent); }
+h1 { margin: 0; font-size: 2.3rem; line-height: 1.15; }
+.headline { margin: 0.35rem 0 0.6rem; font-size: 1.15rem; color: var(--accent); font-weight: 600; }
+.contact { margin: 0; color: var(--muted); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+section { margin: 2rem 0; }
+h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted);
+     border-bottom: 1px solid var(--rule); padding-bottom: 0.35rem; margin: 0 0 1rem; }
+h3 { margin: 0; font-size: 1.05rem; }
+p { margin: 0.25rem 0; }
+.entry { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1.25rem; margin-bottom: 1rem; }
+.when { color: var(--muted); padding-top: 0.1rem; }
+.where { color: var(--muted); font-style: italic; }
+.skills { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.35rem 1.25rem; margin: 0; }
+.skills dt { font-weight: 600; }
+.skills dd { margin: 0; }
+footer { color: var(--muted); font-size: 0.85rem; padding-top: 1rem; padding-bottom: 3rem;
+         border-top: 1px solid var(--rule); }
+@media (max-width: 36rem) {
+  h1 { font-size: 1.9rem; }
+  .entry, .skills { grid-template-columns: 1fr; }
+  .skills dd { margin-bottom: 0.5rem; }
+}
+@media print {
+  :root { --text: #000000; --muted: #444444; --rule: #bbbbbb; --bg: #ffffff; }
+  body { font-size: 11pt; }
+  header { padding-top: 0; }
+  section { margin: 1.2rem 0; break-inside: avoid; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <h1>Alex Example</h1>
+    <p class="headline">MSc Remote Sensing and Environmental Mapping, University College London</p>
+    <p class="contact">London, UK · <a href="mailto:alex.example@example.com">alex.example@example.com</a> · <a href="https://github.com/alex-example">GitHub</a> · <a href="https://www.linkedin.com/in/alex-example">LinkedIn</a></p>
+  </header>
+  <main>
+    <section><h2>About</h2><p>I use satellite data and Python to study how vegetation responds to heat and drought. I am looking for a dissertation project in environmental monitoring.</p></section>
+    <section><h2>Education</h2>
+      <div class="entry">
+        <div class="when">2026–2027</div>
+        <div>
+          <h3>MSc Remote Sensing and Environmental Mapping</h3>
+          <p class="where">University College London</p>
+          <p>Modules include Scientific Computing (Python, Google Earth Engine).</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2022–2025</div>
+        <div>
+          <h3>BSc Geography</h3>
+          <p class="where">Your previous university</p>
+          <p>Dissertation: mapping urban trees from aerial photographs.</p>
+        </div>
+      </div></section>
+    <section><h2>Experience</h2>
+      <div class="entry">
+        <div class="when">Summer 2025</div>
+        <div>
+          <h3>GIS intern</h3>
+          <p class="where">An environmental consultancy</p>
+          <p>Mapped tree cover and green space for planning applications in QGIS.</p>
+        </div>
+      </div></section>
+    <section><h2>Projects</h2>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>Urban greenness from space</h3>
+          <p class="where">Python, Sentinel-2, Google Earth Engine</p>
+          <p>Summer NDVI of London parks in a wet and a dry year.</p>
+        </div>
+      </div></section>
+    <section><h2>Skills</h2><dl class="skills"><dt>Programming</dt><dd>Python (pandas, NumPy, matplotlib, geopandas), Git and GitHub</dd><dt>Earth observation</dt><dd>Google Earth Engine, Sentinel-1 and Sentinel-2, Landsat, MODIS</dd><dt>GIS</dt><dd>QGIS, coordinate reference systems, raster and vector analysis</dd><dt>Languages</dt><dd>English (fluent), Spanish (intermediate)</dd></dl></section>
+  </main>
+  <footer>Last updated December 2026</footer>
+</body>
+</html>
