@@ -20,7 +20,7 @@ GEOG0111 Timetable 2026-27
 |  7	|**Data** 	|  numpy	|  more EO examples	| Numpy exercise ||  [Week 7 notebook](07_NumPy_Arrays_for_EO_.ipynb)||
 |  8	| **GEE** 	|  Google Earth Engine examples	|  	|  	| |  [Week 8 EO data follow up](06_Getting_EO_Data.ipynb) | |
 |  9	|  **Assignments**	| Developing the projects 	|  Essential Skills 	|  	||[Week 9 EO Project Examples](09_Project_Gallery_.ipynb) ||
-|  10	|  **Recap and Assignments**	|  Developing the projects | [Optional topic 1](PartB_Topic1_UHI_London.ipynb) 	| [Optional topic 2](PartB_Topic2_Amazon_Deforestation_Fire.ipynb)  	|[Week 10 Richmong Github](10_Richmond_repo_kit)| [Week 10 Essentials](10_Essentials.ipynb)| [Part 2](GEOG0111_Part_B.ipynb)|
+|  10	|  **Recap and Assignments**	|  Developing the projects | [Optional topic 1](PartB_Topic1_UHI_London.ipynb) 	| [Optional topic 2](PartB_Topic2_Amazon_Deforestation_Fire.ipynb)  	|[Week 10 Richmond Github](10_Richmond_repo_kit)| [Week 10 Essentials](10_Essentials.ipynb)| [Part 2](GEOG0111_Part_B.ipynb)|
 
 
 Note that [Part 1](Geog0111_Part1_2025_26.pdf) and [Part 2](https://colab.research.google.com/drive/1X2N6Qg80QG3aFLeG3rCFSQcZhgrEfyjX?usp=sharing) are the formal assessments for the course. [Part 1](Geog0111_Part1_2025_26.pdf) should be submitted on the Monday after Reading week. [Part 2](https://colab.research.google.com/drive/1X2N6Qg80QG3aFLeG3rCFSQcZhgrEfyjX?usp=sharing) should be submitted in the first week of Term 2. Please read [Code advice](063_Part1_code.ipynb) before submitting work.
